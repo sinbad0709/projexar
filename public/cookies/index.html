@@ -46,9 +46,9 @@
       <div class="card card--p28">
         <dl class="policy-meta">
           <dt>Version</dt>
-          <dd>1.1</dd>
+          <dd>1.2</dd>
           <dt>Effective date</dt>
-          <dd><time datetime="2026-11-27">27 November 2026</time></dd>
+          <dd><time datetime="2026-12-18">18 December 2026</time></dd>
           <dt>Applies to</dt>
           <dd>projexar.com and learning.projexar.com</dd>
           <dt>Review cycle</dt>
@@ -96,7 +96,7 @@
           <li>We do not use analytics cookies or analytics storage.</li>
           <li>Cloudflare, which hosts both sites, sets security cookies that help it tell people from automated traffic (Section 5).</li>
           <li>projexar.com uses session storage to remember your currency and billing choice on the pricing pages, and Cloudflare Turnstile to protect its forms.</li>
-          <li>ProjexaR Learning stores your progress in your browser only if you switch that option on.</li>
+          <li>ProjexaR Learning uses local storage to keep you signed in if you use a Learning account, and stores your progress in your browser only if you switch that option on.</li>
         </ul>
       </section>
 
@@ -131,7 +131,7 @@
 
       <section class="policy__section" id="learning">
         <h2><span class="policy__number">4</span>ProjexaR Learning</h2>
-        <p>ProjexaR Learning can remember your progress in the browser you are using. This is off by default. Nothing is stored until you switch on “Remember my progress on this device”.</p>
+        <p>ProjexaR Learning uses your browser’s local storage for two purposes: keeping you signed in if you have a Learning account, and remembering your progress in that browser if you choose. Learning does not use analytics or advertising storage technologies.</p>
         <div class="policy-table-wrap">
           <table class="policy-table">
             <caption>Storage used on learning.projexar.com.</caption>
@@ -144,14 +144,20 @@
             </thead>
             <tbody>
               <tr>
-                <th scope="row"><code>projexar-learning-progress</code><br>Local storage, set by us, only after you switch it on</th>
-                <td>Let you pick up where you left off. It holds a format version number, the lessons you have completed, the last lesson and section you viewed, when the record was last updated, and your latest score for each module review you complete (correct answers out of the questions in that review). It does not hold your name, any free-text answers, or the answers you selected in a review, and it is not sent to us.</td>
+                <th scope="row">Authentication session<br>Local storage, set by Supabase Auth when you sign in</th>
+                <td>Holds your authentication session information so that the Learning site can keep you signed in to your account. It is used only for sign-in.</td>
+                <td>Cleared when you sign out. Otherwise it remains subject to our authentication settings and to your browser’s storage on that device, and is removed if you clear your browser’s data for the site</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>projexar-learning-progress</code><br>Local storage, set by us, only after you choose “Remember my progress in this browser”</th>
+                <td>Let you pick up where you left off without an account. It holds a format version number, the lessons you have completed, the last lesson and section you viewed, when the record was last updated, and your latest score for each module review you complete (correct answers out of the questions in that review). It does not hold your name, any free-text answers, or the answers you selected in a review. It is separate from account progress, is not copied into your account, and is not sent to us.</td>
                 <td>Deleted after 12 months without an update, or sooner if you switch saving off, reset your progress, or clear your browser’s data for the site</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p>Apart from this record, ProjexaR Learning sets no cookies and uses no other browser storage; the Cloudflare security cookies in Section 5 apply to it as to projexar.com. The progress record is local storage, not a cookie: your browser does not send it to our servers. Because it lives in one browser, it does not carry across to another browser or device, and clearing your browser data removes it permanently. We cannot restore it for you.</p>
+        <p>While you are signed in, the Learning site uses your account progress. When you sign out, any progress you chose to remember in that browser becomes available again.</p>
+        <p>Apart from these items, ProjexaR Learning sets no cookies and uses no other browser storage; the Cloudflare security cookies in Section 5 apply to it as to projexar.com. Both items are local storage, not cookies, so your browser does not send them to our servers with each request. The progress record lives in one browser, so it does not carry across to another browser or device, and clearing your browser data removes it permanently. We cannot restore it for you.</p>
       </section>
 
       <section class="policy__section" id="cloudflare">
@@ -188,7 +194,8 @@
       <section class="policy__section" id="control">
         <h2><span class="policy__number">6</span>How to control storage</h2>
         <ul class="policy__list">
-          <li><strong>ProjexaR Learning progress:</strong> switch off “Remember my progress on this device” or reset your progress on the Learning site. Either removes the saved record.</li>
+          <li><strong>ProjexaR Learning progress:</strong> switch off “Remember my progress in this browser” or reset your progress on the Learning site. Either removes the saved record.</li>
+          <li><strong>ProjexaR Learning sign-in:</strong> signing out of your Learning account clears the authentication session from your browser.</li>
           <li><strong>Your browser:</strong> every major browser lets you view and delete cookies and site data, including local and session storage, for a particular site, and block them in future. Look for “site data” or “cookies and site data” in your browser’s privacy settings.</li>
           <li><strong>Forms on projexar.com:</strong> if you block Cloudflare Turnstile, the forms that use it will not submit. You can email us at <a href="mailto:privacy@projexar.com">privacy@projexar.com</a> instead.</li>
         </ul>
