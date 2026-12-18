@@ -47,6 +47,8 @@ html { scroll-behavior: smooth; }
 
 .section { padding: var(--section-y) var(--gutter-lg); }
 .section--flush-top { padding-top: 0; }
+/* Learning page only: half the usual gap below a section. */
+.section--learning { padding-bottom: calc(var(--section-y) * .5); }
 /* Half the usual lead-in, for a section that sits close under the one above. */
 .section--tight-top { padding-top: calc(var(--section-y) * .4); }
 .section--subtle { background: var(--surface-subtle); }
