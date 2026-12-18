@@ -47,6 +47,8 @@ html { scroll-behavior: smooth; }
 
 .section { padding: var(--section-y) var(--gutter-lg); }
 .section--flush-top { padding-top: 0; }
+/* Learning page only: half the usual gap below a section. */
+.section--learning { padding-bottom: calc(var(--section-y) * .5); }
 /* Half the usual lead-in, for a section that sits close under the one above. */
 .section--tight-top { padding-top: calc(var(--section-y) * .4); }
 .section--subtle { background: var(--surface-subtle); }
@@ -1756,6 +1758,10 @@ html { scroll-behavior: smooth; }
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .split, .split--pricing { gap: 44px; }
   .cta-banner { padding: 52px 40px; }
+  /* Five nav items plus both buttons overrun the bar between here and the
+     900px switch to the menu toggle; tighter gaps make room for them. */
+  .site-header__bar { gap: 16px; }
+  .site-header__nav { gap: 16px; }
 }
 
 @media (max-width: 900px) {

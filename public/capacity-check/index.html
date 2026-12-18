@@ -951,6 +951,11 @@ input:focus,select:focus{ outline:none; border-color:var(--border-brand); box-sh
 }
 .pxr-footer__strapline{ letter-spacing:.08em; text-transform:uppercase; font-weight:var(--weight-bold); }
 
+/* Kept in step with the max-width:1080px header gaps in /styles/site.css. */
+@media (max-width:1080px){
+  .pxr-header__bar{ gap:16px; }
+  .pxr-header__nav{ gap:16px; }
+}
 @media (max-width:900px){
   .pxr-header__bar{ padding:0 20px; gap:16px; }
   .pxr-header__toggle{ display:inline-flex; }
@@ -1003,6 +1008,7 @@ input:focus,select:focus{ outline:none; border-color:var(--border-brand); box-sh
       <a href="/solutions/">Solutions</a>
       <a href="/pricing/">Pricing</a>
       <a href="/capacity-check/" aria-current="page">Capacity Check</a>
+      <a href="/learning/">Learning</a>
     </nav>
     <div class="pxr-header__actions">
       <a class="pxr-btn pxr-btn--secondary" href="/capacity-check/">Run the Capacity Check</a>
@@ -1843,6 +1849,7 @@ input:focus,select:focus{ outline:none; border-color:var(--border-brand); box-sh
       <a href="/solutions/">Solutions</a>
       <a href="/pricing/">Pricing</a>
       <a href="/capacity-check/">Capacity Check</a>
+      <a href="/learning/">Learning</a>
       <a href="/solutions/project-online-migration/">Project Online migration</a>
     </div>
     <div class="pxr-footer__col">
