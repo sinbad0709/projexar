@@ -1756,6 +1756,10 @@ html { scroll-behavior: smooth; }
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .split, .split--pricing { gap: 44px; }
   .cta-banner { padding: 52px 40px; }
+  /* Five nav items plus both buttons overrun the bar between here and the
+     900px switch to the menu toggle; tighter gaps make room for them. */
+  .site-header__bar { gap: 16px; }
+  .site-header__nav { gap: 16px; }
 }
 
 @media (max-width: 900px) {
